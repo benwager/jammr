@@ -1,59 +1,49 @@
 # Pick a beat
 
-Jammr calls a beat a **cartridge**. There are 16 built in, and 24 slots for yours.
+Tracks in Jammr are called **cartridges**. There are **16 built-in ROM cartridges** covering different genres, plus **24 user slots** where your own beats are saved automatically.
 
-Open the list with **MENU → CART EDIT**. The beat changes as you move, so you can audition with your ears.
+You can quickly switch tracks from **MENU → CARTRIDGE** (left/right), or open the full **Cartridge Deck** via **MENU → CART EDIT**. Moving around the deck auditions each cartridge right away.
 
-![The cartridge deck. Sixteen built-in beats, a copy in a user slot, and a button for a new cart.](images/cart-deck.png)
+![Cartridge Deck browser](images/cart-deck.png)
 
-## On this screen
+## Cartridge Deck controls
 
-Move with the D-pad.
+Use the D-pad to highlight any cartridge card:
 
-| Button | Does this |
+| Button | Action |
 | --- | --- |
-| **A** | Edit the beat. A built-in one is copied into a free slot first. The original stays as it was |
-| **X** | Make a copy |
-| **Y** | Rename. A keyboard pops up |
-| **L1 / R1** | Move one of your beats up or down the list |
-| **START**, then **START** again | Delete one of your beats |
-| **L2** | Save a seamless 4-bar `.wav`, and a `.cart` file you can share |
-| **R2** | Import `.cart` files from the exports folder |
-| **B** | Back to playing |
+| **A** | Open the cartridge in [Studio](Make-a-beat) (selecting a built-in ROM track automatically forks a copy into a free user slot so the preset stays untouched) |
+| **X** | Duplicate the selected cartridge into a new user slot |
+| **Y** | Rename a user cartridge with the on-screen keyboard |
+| **L1 / R1** | Reorder user cartridges left or right |
+| **START** *(twice)* | Delete a user cartridge (asks once to confirm) |
+| **L2** | Bounce a seamless 4-bar stereo `.wav` loop + a shareable `.cart` file into `exports/` |
+| **R2** | Scan `exports/` and import any new `.cart` files |
+| **B** | Exit back to Play mode with the selected cartridge loaded |
 
-**+ NEW CART** starts from a clean beat at 120 BPM.
+Selecting **+ NEW CART** at the end of the list creates a clean 120 BPM user cartridge so you can build a groove from scratch.
 
-Your beats save on their own. Where the files go is on [Install](Install). Editing is on [Make a beat](Make-a-beat).
+## Built-in ROM cartridges
 
-## A good first one
-
-| If you want… | Try |
-| --- | --- |
-| Something easy and warm | **01 Sunset House** |
-| Slow, almost no drums | **07 Drift** |
-| Fast | **06 Amen Jungle** or **11 Jump Up** |
-
-## All 16
-
-| | Beat | Speed | |
+| # | Name | BPM | Style |
 | --- | --- | --- | --- |
-| 01 | Sunset House | 122 | Warm house |
-| 02 | Warehouse 303 | 134 | Acid line |
-| 03 | Tokyo Tape | 86 | Soft and slow |
-| 04 | Talkbox Boogie | 114 | Funky |
-| 05 | Berlin Dub | 125 | Dub chords |
-| 06 | Amen Jungle | 168 | Breakbeat |
-| 07 | Drift | 84 | A breathing pad |
-| 08 | Tides | 76 | Slow swell |
-| 09 | Aurora | 96 | Soft pulse |
-| 10 | Liquid Roller | 174 | Drum and bass |
-| 11 | Jump Up | 174 | Wobble bass |
-| 12 | Anthem DnB | 174 | Big drum and bass |
-| 13 | Boom Bap | 92 | Hip hop |
-| 14 | Trip Hop | 76 | Slow and dusty |
-| 15 | Neon Disco | 118 | Disco |
-| 16 | Cloud Garage | 132 | Garage |
+| `01` | **SUNSET HOUSE** | 122 | Warm four-on-the-floor house (`JUNO POLY`, Major) |
+| `02` | **WAREHOUSE 303** | 134 | Driving acid techno (`TB-303 ACID`, Minor) |
+| `03` | **TOKYO TAPE** | 86 | Dusty lo-fi Rhodes & vinyl crackle (`DX7 FM BELL`, Major) |
+| `04` | **TALKBOX BOOGIE** | 114 | Electro-funk slap & talkbox lead (`TALKBOX`, Dorian) |
+| `05` | **BERLIN DUB** | 125 | Deep dub techno chords & echo (`DUB CHORD`, Minor) |
+| `06` | **AMEN JUNGLE** | 168 | 4-bar chopped Amen breakbeat (`HOOVER RAVE`, Minor) |
+| `07` | **DRIFT** | 84 | Drumless breathing ambient pad (`HALO PAD`, Lydian) |
+| `08` | **TIDES** | 76 | Slow ambient pad swells with soft pulse kick (`DX7 FM BELL`, Dorian) |
+| `09` | **AURORA** | 96 | Pulsing pad bed with brushed hats (`JUNO POLY`, Minor) |
+| `10` | **LIQUID ROLLER** | 174 | Atmospheric Rhodes & rolling sub DnB (`DX7 FM BELL`, Minor) |
+| `11` | **JUMP UP** | 174 | Heavy 16-bar wobble bass DnB (`HOOVER RAVE`, Minor) |
+| `12` | **ANTHEM DNB** | 174 | Detuned Reese bass & big stabs (`DUB CHORD`, Minor) |
+| `13` | **BOOM BAP** | 92 | Swung 90s hip-hop drums & bass (`DX7 FM BELL`, Minor) |
+| `14` | **TRIP HOP** | 76 | Slow, moody brushed groove with vinyl dust (`HALO PAD`, Dorian) |
+| `15` | **NEON DISCO** | 118 | Octave bass disco groove (`PLUCK`, Mixolydian) |
+| `16` | **CLOUD GARAGE** | 132 | Swung 2-step UK garage (`BRASS STAB`, Minor) |
 
-You can also step through beats without opening this list. **MENU → CARTRIDGE**, then left and right.
+See [Install](Install) for where `carts.dat` and exported `.wav` / `.cart` files live on your SD card or computer.
 
 Next: [Make a beat](Make-a-beat)

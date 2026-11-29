@@ -1,50 +1,46 @@
 # The screen
 
-The screen is the handheld, drawn in front of you. Left hand, right hand, and the song in the middle.
+The main Play screen is laid out like the handheld itself: the track display sits at the top, and the three control groups underneath mirror what's under your thumbs and index fingers.
 
-![The full play screen, with the song on top and the controls underneath.](images/play.png)
+![Full Play screen](images/play.png)
 
-## The lights
+## Top status LEDs
 
-Top right, four small lights.
+In the top-right corner of the chassis, four indicator LEDs show what's currently active:
 
-| Light | When it is on |
+| LED | Meaning |
 | --- | --- |
-| **PLAY** | Pulses with the beat |
-| **ARP** | An arp is running. It is playing notes for you |
-| **LOOP** | Your loop has something in it |
-| **REC** | You are recording. It blinks while a count-in is waiting |
+| **PLAY** | Flashes on every beat while the track is running |
+| **ARP** | Lit when the arpeggiator is held or latched on |
+| **LOOP** | Lit once you have notes or hits recorded in the looper |
+| **REC** | Solid red while recording (blinks during a count-in) |
 
-## The song
+## Center display
 
-The dark panel is the track.
+The dark screen in the middle shows what the backing track and audio engine are doing:
 
-- **Name and speed.** `02 WAREHOUSE 303` and `134 BPM`. BPM is how fast it is.
-- **The sound.** Under the name, the current synth.
-- **Key.** The key everything is in. Change it in [Settings](Settings).
-- **The waveform.** What the music looks like right now.
-- **The chord.** The big name, like `Fm7`. Orange D-pad keys fit this chord.
-- **The bar.** A row of steps, so you can see where beat 1 is.
-- **The thin strip at the bottom.** A peek at your loop. **SELECT** opens the big view.
+- **Cartridge & BPM (top row):** Shows the active track (e.g. `02 WAREHOUSE 303`) on the left and the tempo (`134 BPM`) on the right.
+- **Sound, key, swing & backing (second row):** Shows your current D-pad sound on the left, and the session key (`KEY F`), swing amount, and backing mode (`BAND` / `BEAT` / `SOLO`) on the right. Short pop-up messages also appear in this bar.
+- **Oscilloscope (left):** Live stereo waveform of the master output, plus overlays when you're holding a build (`BUILD 64% · LET GO TO DROP`), snare roll, breakdown, or drop countdown (`DROP IN 3`).
+- **Chord & bar meter (right):** Displays the 4 chords in the current phrase, an 8-bar progress bar (with small ticks under turnaround fill bars), and stereo VU meters.
+- **Compact loop strip (bottom):** A miniature overview of your recorded loop lanes and playhead. Press **SELECT** to expand it into the full 10-lane view.
 
-Words sometimes appear on the waveform. `DROP IN 3` means a drop is on the way. `LET GO TO DROP` means you are still holding the build.
+## Control deck
 
-## Your hands
+Below the display are the three control bays. Whenever you [switch modes](Switch-the-buttons), the labels on the keycaps update automatically so you don't have to remember hidden mappings:
 
-Under the song, three groups. The words on them change when you [switch modes](Switch-the-buttons). Read the label. It matches what the button will do.
-
-| On the left | In the middle | On the right |
+| Left | Middle | Right |
 | --- | --- | --- |
-| **D-pad.** Eight notes in a circle. The one you are holding lights up. | **Shoulders.** L1, L2, R1, R2. | **Pads.** A, B, X, Y in a diamond. |
+| **D-Pad ring:** 8 notes, bass steps, or chords, with orange LEDs on chord tones | **Shoulders:** `L1`, `L2`, `R1`, `R2` performance & expression controls | **Face pads:** `A`, `B`, `X`, `Y` arranged in the handheld diamond |
 
-## The bottom edge
+## Bottom system buttons
 
-| Button | What the label means |
+| Button | What it does |
 | --- | --- |
-| **SELECT** | Opens the looper. Hold it and press another button to change what that button does |
-| **START** | Records. Hold it to clear |
-| **MENU** | Settings, and the place where you edit beats |
+| **SELECT** | Tap to open/close the looper; hold **SELECT** + another button to switch control modes |
+| **START** | Tap to start or lock loop recording; hold to open the Clear / Undo menu |
+| **MENU** | Opens the Settings menu and Cartridge Studio |
 
-The full list is on [Buttons](Buttons).
+For a full breakdown of every button, see [Buttons](Buttons).
 
 Next: [Buttons](Buttons)

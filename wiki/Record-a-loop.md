@@ -1,51 +1,44 @@
 # Record a loop
 
-A loop is 4 bars when you start. Change that in **MENU → LOOP LEN** before you record. The choices are **2**, **4**, and **8** bars.
+By default, the looper records a 4-bar phrase, though you can change it to **2**, **4**, or **8** bars in **MENU → LOOP LEN** (if you make an existing loop longer, your recorded bars tile automatically to fill the new length).
 
-![The loop view on Sunset House. Ten lanes, and a playhead moving across a 4-bar loop.](images/looper.png)
+![10-lane looper view on Sunset House](images/looper.png)
 
-## Record
+## Recording and overdubbing
 
-1. Tap **START**. **REC** lights up.
-2. Play. Melody, arp, bass, chords, drums, pads. Each part lands on its own lane.
-3. Tap **START** again. The loop locks and keeps playing. **LOOP** stays lit.
+1. Tap **START** to start recording (**REC** lights up and the looper view opens).
+2. Play whatever you want (lead melodies, arpeggios, basslines, chords, finger drums, or chord/808 pads). Each part goes onto its own lane.
+3. Tap **START** again when you're done to lock the loop into playback (**PLAY**).
 
-Tap **START** again later to record another layer on top. Lead and arp can stack. The arp lane remembers the synth, and the echo, you used when you recorded it.
+You can tap **START** again at any point to overdub more layers on top. **Lead** and **Arp** have separate voices and lanes, so you can record an arpeggio with one synth, switch synths with **L1**, and play or record a lead melody right over it. Each recorded note remembers the synth engine and **R2** delay send it was played with.
 
-Want the recording to start on beat 1? **MENU → REC MODE → COUNT-IN**. **START** then waits, counts `REC IN 4… 3… 2… 1`, and begins on the next bar. **REC** blinks while it waits.
+> **Prefer a count-in?** Set **MENU → REC MODE** to **COUNT-IN**. Tapping **START** will arm recording (`REC IN 4… 3… 2… 1`) and punch in cleanly on beat 1 of the next bar.
 
-## See the lanes
+## Viewing the 10 lanes
 
-Tap **SELECT**. The song panel opens into ten lanes.
+Tap **SELECT** at any time to open or close the full multi-track roll:
 
 `LEAD` · `ARP` · `BASS` · `CHORD` · `KICK` · `SNR` · `HAT` · `CLAP` · `STAB` · `808`
 
-Dots are what you played. Tap **SELECT** again to close it.
+## Undo or clear a single lane
 
-## Undo, or erase one part
+Hold **START** for about half a second to open the **Clear Loop** menu:
 
-Hold **START** for about half a second.
-
-| Press | Result |
+| Button | Action |
 | --- | --- |
-| **X** | Undo the last take. Up to 8 undos |
-| **A** on a lane | Erase that lane. The others stay |
-| **A** on **ALL** | Erase the whole loop |
-| **B** | Close the list |
+| **X** | Undo the last recorded take (up to 8 levels of undo) |
+| **A** *(on a lane)* | Clear just that lane (e.g. `ARP`, `LEAD`, `BASS`, or `KICK`) while keeping everything else |
+| **A** *(on `ALL`)* | Wipe the entire loop |
+| **B** or **START** | Close the menu without clearing |
 
-Erasing your bass brings the band's bass back. Erasing your chords hands the chords back to the band too.
+If you recorded your own bassline or chord progression, clearing that lane hands the part back to the backing band automatically.
 
-## If you lose the beat
+## Metronome click
 
-**MENU → CLICK**.
-
-| | |
-| --- | --- |
-| **OFF** | Quiet |
-| **SOLO** | Clicks when the backing drums are off |
-| **REC** | Clicks while you record |
-| **ON** | Always clicks |
-
-It is a woodblock on the quarter note.
+If you're recording in **SOLO** mode without backing drums and want a timing reference, open **MENU → CLICK** to turn on the quarter-note woodblock metronome:
+- **OFF:** always silent.
+- **SOLO:** clicks only when Backing is set to `SOLO`.
+- **REC:** clicks whenever you're recording or counting in.
+- **ON:** clicks all the time.
 
 Next: [Pick a beat](Pick-a-beat)

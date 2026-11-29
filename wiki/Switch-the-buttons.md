@@ -1,69 +1,56 @@
 # Switch the buttons
 
-The music keeps playing while you do this.
+You can change what the D-pad, face buttons, or shoulder buttons do on the fly without stopping the music:
 
 1. Hold **SELECT**.
-2. Press one button in the group you want to change.
-3. Let go of **SELECT**.
+2. Press any button in the group you want to switch (the D-pad, a face pad, or a shoulder button).
+3. Release **SELECT**. The on-screen labels update right away to show the new controls.
 
-The labels redraw. Read the button. It is the instruction.
+*(You can also switch **D-PAD**, **PADS**, and **SHOULDERS** from the [Settings menu](Settings).)*
 
-You can also change **D-PAD**, **PADS**, and **SHOULDERS** from [MENU](Settings).
+## D-pad modes (`SELECT + D-pad`)
 
-## D-pad
-
-Hold **SELECT** and press the **D-pad**. Each press cycles to another job.
-
-| Mode | You are playing |
+| Mode | What it plays |
 | --- | --- |
-| **Lead** | A melody. Tap **L1** to try the next synth |
-| **Bassline** | The bass. Tap **L1** to try the next bass sound |
-| **Chords** | One chord per direction. Tap **L1** to change the chord sound |
+| **Lead** | Melody notes across 13 synth engines (tap **L1** to change synths) |
+| **Bassline** | Monophonic bass across 9 bass engines (tap **L1** to change bass sounds) |
+| **Chords** | One diatonic chord per direction across 6 chord tones (tap **L1** to change tone) |
 
-Play bass or chords and the backing band steps aside for the rest of the bar. Stop, and it comes back on the next bar.
+Whenever you start playing in **Bassline** or **Chords** mode, the backing band automatically mutes its own bass or chords for the rest of the bar so your part doesn't clash. Stop playing, and the band takes the part back on beat 1 of the next bar.
 
-![Bassline on the D-pad, DJ on the shoulders. L1 says KILL LO. The small line still says tap to change the bass sound.](images/bass.png)
+![Bassline mode on the D-pad and DJ mode on the shoulders](images/bass.png)
 
-## Face buttons
+## Face pad modes (`SELECT + A / B / X / Y`)
 
-Hold **SELECT** and press **A**, **B**, **X**, or **Y**.
-
-| Mode | X top | Y left | A right | B bottom | Hold a pad |
+| Mode | X (top) | Y (left) | A (right) | B (bottom) | Holding a pad |
 | --- | --- | --- | --- | --- | --- |
-| **Perform** | Snare roll | Breakdown | Chord | 808 | The move printed on the pad |
-| **Drum kit** | Hat | Snare | Clap | Kick | It repeats in time |
-| **FX** | Siren | Rewind | Air horn | Laser | The effect holds |
+| **Perform** | Snare roll | Breakdown | Chord stab | 808 sub | Triggers the build, breakdown, pad swell, or sub ring |
+| **Drum kit** | Hi-hat | Snare | Clap | Kick | Auto-repeats in time (16ths on hat/snare, 8ths on kick/clap) |
+| **FX** | Dub siren | Tape rewind | Air horn | Laser | Sustains or repeats the sound effect |
 
-![Drum kit. The pads read HAT, SNARE, CLAP, and KICK, and each one says REPEAT.](images/drum-kit.png)
+![Drum kit mode on the face pads](images/drum-kit.png)
 
-## Shoulders
+## Shoulder modes (`SELECT + L1 / R1 / L2 / R2`)
 
-Hold **SELECT** and press **L1**, **R1**, **L2**, or **R2**.
+Quick-tapping **L1** always cycles your active D-pad sound, and quick-tapping **R1** always latches/cycles the arpeggiator, regardless of which shoulder mode you're in. Holding the shoulders gives you three different setups:
 
-Tap **L1** still changes the D-pad sound, in every shoulder mode. The hold does the big word on the button.
-
-| | L1 hold | R1 hold | L2 hold | R2 hold |
+| Mode | Hold L1 | Hold R1 | Hold L2 | Hold R2 |
 | --- | --- | --- | --- | --- |
-| **FX** | Octave up | Arp | Build, then drop | Filter and echo |
-| **DJ** | Take the bass out | Echo throw | Build, then drop | A low-pass sweep |
-| **Express** | Pitch bend | Vibrato | Extra notes. See below | Chops the sound into 16ths |
+| **FX** | Octave up | Momentary arp | Build → Drop | Open filter + stereo delay |
+| **DJ** | Kill low end | DJ echo throw | Build → Drop | Master low-pass filter sweep |
+| **Express** | Pitch bend | Vibrato | Harmonic layer *(see below)* | 16th-note rhythmic gate |
 
-**Express L2** follows the D-pad:
+In **Express** mode, holding **L2** adapts to whichever D-pad mode you're using:
+- **Lead:** Adds a harmony note a third higher.
+- **Bassline:** Adds an upper octave layer for extra grit.
+- **Chords:** Adds a 9th on top of the chord.
 
-| D-pad is on | L2 adds |
-| --- | --- |
-| Lead | A harmony a third up |
-| Bass | A thicker octave |
-| Chords | A 9th on the chord |
+Holding **L2 + R2** together triggers a tape stop in both **FX** and **DJ** modes.
 
-**L2 + R2** is always the tape stop.
+![Chords on D-pad, Express on shoulders, and FX on face pads](images/chords.png)
 
-![All three groups switched at once. Chords on the D-pad, Express on the shoulders, FX on the pads.](images/chords.png)
+## Tap tempo (`SELECT + START`)
 
-## Tempo
-
-Hold **SELECT** and tap **START** in time. Two to four taps sets the speed.
-
-**MENU → TEMPO**, then **X**, puts the beat's own speed back.
+Hold **SELECT** and tap **START** two to four times on the beat to set a live session tempo. To jump back to the cartridge's original BPM, open **MENU → TEMPO** and press **X**.
 
 Next: [Record a loop](Record-a-loop)

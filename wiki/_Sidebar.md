@@ -1,4 +1,4 @@
-**Play**
+**Playing**
 
 - [Home](Home)
 - [Start here](Start-here)
@@ -7,7 +7,7 @@
 - [Switch the buttons](Switch-the-buttons)
 - [Record a loop](Record-a-loop)
 
-**Your music**
+**Tracks & Studio**
 
 - [Pick a beat](Pick-a-beat)
 - [Make a beat](Make-a-beat)

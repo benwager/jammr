@@ -1,63 +1,61 @@
 # Install
 
-Jammr is at home on a small Linux handheld. It also runs on a Mac or a Linux computer.
+Jammr is built primarily for 640×480 `aarch64` Linux handhelds running [PortMaster](https://portmaster.games/) (**muOS**, **Knulli**, **ROCKNIX**, **ArkOS**), and also builds natively on macOS and Linux desktops.
 
-## On a handheld
+## Installing on a handheld (PortMaster)
 
-You need [PortMaster](https://portmaster.games/) on an `aarch64` device. That includes muOS, Knulli, ROCKNIX, and ArkOS.
+1. Download `jammr.zip` from Releases (or run `make port` to build `dist/jammr.zip` with Docker).
+2. Copy `jammr.zip` into PortMaster's `autoinstall` folder on your SD card:
+   - **muOS:** `MUOS/PortMaster/autoinstall/jammr.zip` *(make sure to open the **PortMaster** app on the device rather than muOS Archive Manager, which only installs `.muxzip` files)*
+   - **Knulli / ROCKNIX / ArkOS:** `roms/ports/PortMaster/autoinstall/jammr.zip`
+3. Launch the **PortMaster** app on the handheld. It unpacks Jammr automatically and removes the zip.
+4. Launch **Jammr** from your **Ports** menu.
 
-1. Download `jammr.zip` from Releases.
-2. Copy it into PortMaster's `autoinstall` folder on the SD card.
-   - **muOS:** `MUOS/PortMaster/autoinstall/jammr.zip`
-   - **Knulli, ROCKNIX, ArkOS:** `roms/ports/PortMaster/autoinstall/jammr.zip`
-3. Open the **PortMaster** app on the device. It unpacks Jammr and removes the zip.
-4. Open **Jammr** from **Ports**.
+**Troubleshooting & button notes:**
+- The **MENU** button uses your device's Guide / Function button by default. If your handheld uses a different button, you can remap it in PortMaster or in `jammr.gptk`.
+- If Jammr fails to launch, check `ports/jammr/log.txt` on the SD card for error output.
 
-On muOS, use the PortMaster app. The Archive Manager installs a different kind of zip.
+### Where your files live on the SD card
 
-The **Menu** button is Guide on most pads. If it does nothing, remap it in PortMaster.
-
-If Jammr does not start, read `jammr/log.txt` on the SD card.
-
-### Your files on the SD card
-
-| | |
+| File / Folder | SD Card Path |
 | --- | --- |
-| Beats you made | `ports/jammr/conf/jammr/jammr/carts.dat` |
-| Wavs and `.cart` files | `ports/jammr/exports/` |
+| Saved user cartridges | `ports/jammr/conf/jammr/jammr/carts.dat` |
+| Exported `.wav` loops & `.cart` files | `ports/jammr/exports/` |
 
-Put a shared `.cart` in `exports`, then press **R2** on the [beat list](Pick-a-beat).
+To load someone else's `.cart` file on your handheld, drop it into `ports/jammr/exports/` and press **R2** on the [Cartridge Deck](Pick-a-beat).
 
-## On a Mac
+---
 
+## Building on macOS or Linux
+
+**macOS:**
 ```bash
 brew install sdl2 sdl2_ttf
 make run
 ```
 
-## On Linux
-
+**Linux (Debian / Ubuntu):**
 ```bash
 sudo apt-get install build-essential pkg-config libsdl2-dev libsdl2-ttf-dev
 make run
 ```
 
-**F11** is fullscreen. Click anything drawn on screen. The keyboard map is on [Buttons](Buttons).
+Press **F11** to toggle fullscreen. All controls can be played with the keyboard or clicked with a mouse. See [Buttons](Buttons) for the full key map.
 
-### Your files on a computer
+### Where your files live on desktop
 
-Beats save on their own.
-
-| | |
+| Platform | Path |
 | --- | --- |
-| Mac | `~/Library/Application Support/jammr/jammr/carts.dat` |
-| Linux | `~/.local/share/jammr/jammr/carts.dat` |
-| Exported wavs and `.cart` files | An `exports` folder next to Jammr, when you start it from the project folder |
+| macOS saves | `~/Library/Application Support/jammr/jammr/carts.dat` |
+| Linux saves | `~/.local/share/jammr/jammr/carts.dat` |
+| Exported `.wav` & `.cart` files | `./exports/` inside the project folder (when launched from the repo) |
 
-## If the screen is waiting
+---
 
-![The waiting screen. It says JAMMR, PRESS ANY BUTTON, and names the beat you are about to hear.](images/attract.png)
+## Attract screen & Kiosk mode
 
-Press anything. Some builds show this after the handheld has been left alone, and then return to a fresh beat.
+![Attract screen](images/attract.png)
 
-Back to [Start here](Start-here).
+When Jammr first opens, press any button on the attract screen to start playing. If you're setting up a handheld for an event or demo table, building with `make KIOSK=1` (or `KIOSK=1 ./portmaster/build.sh`) returns to this screen automatically after 60 seconds of inactivity.
+
+Back to [Start here](Start-here)

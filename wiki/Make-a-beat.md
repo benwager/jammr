@@ -1,149 +1,104 @@
 # Make a beat
 
-This is where a beat becomes yours.
+Open **MENU → CART EDIT** and press **A** on any cartridge to open the **Cartridge Studio** (picking a built-in ROM track automatically forks a copy into one of your 24 user slots first, or choose **+ NEW CART** to start from a clean 120 BPM template).
 
-**MENU → CART EDIT**, then **A** on a beat.
+## Navigating the 5 tabs
 
-A built-in beat is copied into one of your 24 slots first. The original is left alone. **+ NEW CART** starts blank, at 120 BPM.
+Use **L1** and **R1** to move across the five Studio tabs while the groove plays live in the background:
 
-## Five tabs
-
-**L1** and **R1** move between the tabs. The beat keeps playing, so you hear each change.
-
-| Tab | It is |
+| Tab | What you edit |
 | --- | --- |
-| **1 Beat** | Drums, bass, and chords, step by step |
-| **2 Harmony** | Key, scale, and the chord progression |
-| **3 Synth** | Speed, swing, and the sounds |
-| **4 Drums** | The kit, the fills, and the drop |
-| **5 Mix** | How loud each part is |
+| **1 Beat** | 6-lane step sequencer for Kick, Snare, Hi-Hat, Clap, Bass, and Chords |
+| **2 Harmony** | Scale, chord pace, key, song form, 8-chord progression, and Groove Arp |
+| **3 Synth** | Tempo, swing, lead synth, bass engine/filter/wobble, and chord/pad voice |
+| **4 Drums** | Drum kit character, turnaround fills, drop impacts, and drum tone sliders |
+| **5 Mix** | Per-stem levels (0%–200%), sidechain ducking, reverb, dub echo, drive, and vinyl |
 
-| Anywhere in here | |
-| --- | --- |
-| **MENU** | Save and go back to playing |
-| **SELECT** | Back to the list of beats |
-| **START** | Pause or resume |
-| **SELECT + B** | Undo. Up to 8 edits |
-| **B** | Back to the list, from inside a tab |
+### Global Studio shortcuts (work on every tab)
+- **MENU:** Save and return to Play mode.
+- **SELECT** *(tap)*: Return to the Cartridge Deck (pressing **B** also returns to the Deck from tabs **3**, **4**, and **5**).
+- **START:** Pause or resume playback.
+- **SELECT + B:** Undo (up to 8 edits).
+- **SELECT + Y:** Rename the cartridge.
+- **SELECT + X:** Export a 4-bar `.wav` loop + `.cart` file.
+- **SELECT + L1 / R1:** Load a built-in ROM preset into the current user cart as a starting point.
+
+---
 
 ## 1 Beat
 
-![The beat grid. Rows are kick, snare, hat, clap, bass, and chords. Columns are steps.](images/studio-beat.png)
+![Studio 1 Beat step sequencer](images/studio-beat.png)
 
-Rows are instruments. Columns are steps in the bar. The playhead moves across the grid.
+Each row is one instrument (`KICK`, `SNARE`, `HI-HAT`, `CLAP`, `BASS`, `CHORDS`) and each column is one 16th-note step in the bar:
 
-| | |
-| --- | --- |
-| D-pad | Move |
-| **A** | Turn the step on or off |
-| **B** | Erase it |
-| **X** and **Y** | Change how that hit sounds. Louder, softer, a different note, a strum |
-| **L2 / R2** | Another bar. A part can be up to 16 bars long |
-
-The line under the grid describes the step you are on. Read that line. You do not have to memorize the codes.
-
-Along the bottom: bar length, copy this bar to the next, seed a groove, clear the bar, and shift. **X** on **SHIFT** shifts the other way. **Y** or **B** undoes.
+- **D-pad** moves around the grid (and down onto the 5 pattern tools along the bottom).
+- **A** turns a step on or off; **B** erases it.
+- **X** and **Y** change velocity, pitch, chord degree, wobble speed, or strum style for the highlighted step. The readout directly below the grid explains the current step in plain English so you don't need to memorize symbols.
+- **L2 / R2** switches between bars (each lane can be `1`, `2`, `4`, `8`, or `16` bars long), and **SELECT + Left / Right** rotates the current bar's steps left or right.
+- **Bottom toolbar:** `BARS` (change pattern length), `COPY -> NEXT`, `SEED GROOVE`, `CLEAR BAR`, and `SHIFT >>` (press **A** to apply to the current lane, **X** to apply across all lanes / shift left, or **Y** / **B** to undo).
 
 <details>
-<summary>What X and Y do on each row</summary>
+<summary>Details: what X and Y adjust on each lane</summary>
 
-**Kick, snare, hat, clap**
-
-- **X** cycles the hit: Hit, Accent, Ghost, Soft, Open Hat
-- **Y** toggles accent, or an open hat
-
-**Bass**
-
-- **X** picks the note: 1, 2, 3, 4, 5, 7, +8, −8, −7, −5
-- **Y** cycles the feel: NORM, ACC, W1 through W6, HOLD. The W steps are wobble speeds
-
-**Chords**
-
-- **X** picks the chord for the bar, a high voicing (`+8`), or a scale degree (`I`–`VII`)
-- **Y** picks the strum: AUTO, TIGHT CHOP, STRUM UP, STRUM DOWN, HARP ROLL, WARM SWELL
+- **Kick / Snare / Hi-Hat / Clap:** **X** cycles hit types (`Hit`, `Accent`, `Ghost`, `Soft`, `Open Hat`); **Y** toggles Accent (or Open Hat on the Hi-Hat lane).
+- **Bass:** **X** cycles scale intervals (`1`, `2`, `3`, `4`, `5`, `7`, `+8`, `-8`, `-7`, `-5`); **Y** cycles accent and per-step wobble LFO rates (`NORM`, `ACC`, `W1`–`W6`, `HOLD`).
+- **Chords:** **X** picks the bar's progression chord (`PROG`), high voicing (`+8`), or a specific scale degree (`I`–`VII`); **Y** sets per-step articulation (`AUTO`, `TIGHT CHOP`, `STRUM UP`, `STRUM DOWN`, `HARP ROLL`, `WARM SWELL`).
 
 </details>
 
+---
+
 ## 2 Harmony
 
-![Harmony. Scale, how often the chord changes, the key, two sections of chords, and a groove arp.](images/studio-harmony.png)
+![Studio 2 Harmony tab](images/studio-harmony.png)
 
-| Control | What to do with it |
-| --- | --- |
-| **Scale** | Major, minor, and a few others. This is why the notes you play fit |
-| **Chord pace** | How long a chord lasts. Half a bar, or 1, 2, 4, or 8 bars. One bar is a calm start |
-| **Key** | C through B |
-| **Song form** | How section A and section B take turns. **X** copies A into B |
-| **The eight chords** | **A** and **B** step through choices. **X** flips a chord up an octave |
-| **Groove arp** | A pattern that can sparkle over the chords. **Y** plays it |
+- **Scale:** Choose from 9 scales (`MAJOR`, `MINOR`, `DORIAN`, `LYDIAN`, `MIXOLYDIAN`, `PHRYGIAN`, `HARM MINOR`, `PHRYG DOM`, `MELODIC MIN`).
+- **Chord Pace:** How fast chords advance (`1/2`, `1`, `2`, `4`, or `8` bars per chord).
+- **Session Key:** Transposes the session across all 12 chromatic keys (`C`–`B`).
+- **Song Form:** Controls how Section A and Section B alternate (`AA->BB`, `A->B`, `A->B PUSH`, `LOOP A`, `LOOP B`). Press **X** here to copy Section A's chords into Section B.
+- **Section A & B Chords (8 slots):** Press **A** / **B** (or `R2` / `L2`) to step through chord degrees, and **X** to flip between normal and lower octave voicing.
+- **Groove Arp Phrase (8 steps):** Customizes the cartridge's `GROOVE` arpeggiator pattern (**A / B** steps pitch, **X** toggles a rest, and **Y** auditions the arp live over the track).
+
+---
 
 ## 3 Synth
 
-![Synth. Sliders for tempo, swing, bass, and chords, plus a live waveform.](images/studio-synth.png)
+![Studio 3 Synth tab](images/studio-synth.png)
 
-Left and right change the highlighted row. Up and down move between rows. **A** steps through named sounds. Hold **Y** to move a slider faster.
+Use **Up / Down** to pick a row and **Left / Right** (or `L2 / R2`) to adjust it. Hold **Y** (or **X**) for larger jumps, and press **A** to cycle choice rows or audition the sound:
 
-The useful ones on a first visit:
+- **Groove & Lead:** Adjust **Tempo** (`60–200 BPM`), **Swing** (`50%–70%`), and the default **Lead Synth** (`13` engines).
+- **Bass Synth:** Pick from `9` **Bass Engines** (`CLASSIC SAW`, `PURE SUB`, `JUMP-UP WOBBLE`, `DETUNED REESE`, `ACID SQUARE`, `FM DONK`, `SLAP FUNK`, `FM GROWLER`, `WARM PICK`) and shape sustain, filter bite, resonance, and glide or wobble LFO speed.
+- **Harmonic Bed:** Choose from `9` **Chord / Pad Voices** (including stabs, Rhodes, organ, chorus strings, Wurlitzer, clav, and breathing ambient pads) and `7` **Strum Feels**.
 
-| | |
-| --- | --- |
-| **Tempo** | 60 to 200 BPM |
-| **Swing** | How much the offbeats lean. 50% is straight |
-| **Lead, bass, chord** | The sounds this beat is built from |
-| **Chord strum** | Straight, chopped, strummed, or a harp roll |
-
-The waveform on the right is the sound you are hearing.
+---
 
 ## 4 Drums
 
-![Drums. Kit, fill, and drop, with meters for kick, snare, hat, and clap.](images/studio-drums.png)
+![Studio 4 Drums tab](images/studio-drums.png)
 
-| | |
-| --- | --- |
-| **Kit** | The drum machine character |
-| **Turnaround** | The fill at the end of a phrase. **OFF** means no fill |
-| **Fill interval** | How often that fill arrives |
-| **Drop impact** | The sound when you let go of a build, a roll, or a breakdown |
-| **The sliders** | Length and tone of the kick, snare, and hat |
+- **Kit Character:** Switch between `8` drum kits (`CLUB 909`, `AMEN BREAK`, `BRUSHED SOFT`, `TR-808 SUB`, `12-BIT CRUNCH`, `80S LINN`, `INDUSTRIAL RAVE`, `STUDIO DRY`).
+- **Turnaround Fill & Interval:** Pick what happens at the end of 4/8/16-bar phrases (`AUTO`, `OFF`, `SUBTLE PICKUP`, `CLUB SNARE ROLL`, `BREAK CHOP`, `DROP-OUT MUTE`, `TOM PITCH ROLL`, or `RANDOM FILL`). Press **X** to audition the turnaround fill right away.
+- **Drop Impact:** Pick the landing sound after a Build, Roll, or Breakdown (`CLUB SMASH`, `808 + BLOOM`, `SUB DIVE`, `DUB SIREN`, `LASER RAVE`, `DRY CUT`, or `RANDOM DROP`). Press **X** on this row to test the drop impact.
+- **Drum Sculpting & Solo:** Tweak kick boom, sub pitch, snare body/snap, ghost snares, and hi-hat sizzle. Press **Y** at any time to solo the drum kit.
 
-**X** previews the fill or the drop. **Y** solos the kit so you hear the drums on their own.
+---
 
 ## 5 Mix
 
-![Mix. Four level sliders at 100%, plus echo, drive, and tape.](images/studio-mix.png)
+![Studio 5 Mix tab](images/studio-mix.png)
 
-Four levels: **chords**, **bass**, **drums**, **lead**. **100%** is normal. Each one goes from silent to twice as loud.
+- **Stem Levels (`Chords / Pad`, `Bass`, `Drums`, `Lead Synth`):** Balance each part from `0%` (muted) to `200%` (`+6 dB`), with `100%` unity ticks and live post-fader VU meters on the right.
+- **Master Bus Macros:** Adjust **Chord Ducking** (kick sidechain pump), **Reverb Space**, **Dub Echo Send**, **Master Drive** (warm saturation), and **Vinyl & Tape** dust/hiss.
+- Press **Y** to solo the highlighted stem, or **X** to reset a slider to its default value.
 
-| | |
-| --- | --- |
-| Left / right | Move the slider |
-| **Y** | Solo that part |
-| **X** | Put the slider back |
+---
 
-Under those: reverb, echo, drive, and a vinyl and tape tone. Leave them down until you want the beat wetter or dirtier. **Chord ducking** pulls the chords down for a moment when the kick hits. Lower it if that pump is too strong.
+## Renaming & exporting
 
-## Rename and share
+![On-screen rename keyboard](images/rename.png)
 
-![The rename keyboard, over a dimmed studio.](images/rename.png)
-
-**Y** on the beat list opens the keyboard. Inside the studio, **SELECT + Y** opens it.
-
-| | |
-| --- | --- |
-| D-pad | Move between letters |
-| **A** | Type |
-| **Y** | Space |
-| **B** | Delete one character |
-| **X** | Clear the name |
-| **START** | Save |
-
-Names can be 23 characters.
-
-**L2** on the beat list writes two files. Inside the studio, **SELECT + X** does the same thing.
-
-- A 4-bar `.wav` you can play anywhere
-- A `.cart` file someone else can load with **R2**
-
-On a handheld, both land in `ports/jammr/exports/`. Drop a `.cart` in that same folder, then press **R2**.
+- **Rename:** Press **Y** on the Cartridge Deck (or **SELECT + Y** inside Studio) to open the 23-character keyboard (**D-pad** moves, **A** types, **Y** adds a space, **B** deletes, **X** clears, **START** saves; typing on a computer keyboard works too).
+- **Export & Share:** Press **L2** on the Cartridge Deck (or **SELECT + X** inside Studio) to write both a seamless **4-bar 16-bit `.wav` loop** and a tiny **`.cart` file** into `exports/`. Anyone else can drop that `.cart` file into their `exports/` folder and press **R2** on the Cartridge Deck to load it.
 
 Next: [Settings](Settings)

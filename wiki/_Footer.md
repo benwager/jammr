@@ -1,1 +1,1 @@
-Orange keys fit the chord that is playing.
+Jammr - Pocket Jam Station · Orange D-pad keys highlight notes in the current chord.
