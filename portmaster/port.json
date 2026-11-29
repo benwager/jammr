@@ -1,0 +1,32 @@
+{
+  "version": 4,
+  "name": "jammr.zip",
+  "items": [
+    "Jammr.sh",
+    "jammr"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Jammr - Pocket Jam Station",
+    "porter": [
+      "Ben Wager"
+    ],
+    "desc": "Pocket synth, finger-drums, looper, and full-screen Cartridge Studio for RG35XX and other PortMaster handhelds.",
+    "desc_md": null,
+    "inst": "Ready to run.",
+    "inst_md": null,
+    "genres": [
+      "rhythm",
+      "other"
+    ],
+    "image": {},
+    "rtr": true,
+    "exp": false,
+    "runtime": [],
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ],
+    "min_glibc": ""
+  }
+}

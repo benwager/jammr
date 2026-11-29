@@ -1,0 +1,33 @@
+back = tab
+start = enter
+
+a = l
+b = k
+x = i
+y = j
+
+l1 = q
+l2 = u
+r1 = e
+r2 = o
+
+up = up
+down = down
+left = left
+right = right
+
+left_analog_up = up
+left_analog_down = down
+left_analog_left = left
+left_analog_right = right
+
+# SELECT is the hotkey. The defaults send ESC for SELECT+L1 and SELECT+B,
+# and this instrument quits on ESC. Match the normal buttons instead.
+a_hk = l
+b_hk = k
+x_hk = i
+y_hk = j
+l1_hk = q
+l2_hk = u
+r1_hk = e
+r2_hk = o

@@ -1,0 +1,29 @@
+# Third-party assets bundled with Jammr - Pocket Jam Station
+
+## Fonts
+
+### Space Mono — `Body.ttf`, `Display.ttf`
+Copyright 2016 The Space Mono Project Authors
+https://github.com/googlefonts/spacemono
+
+Licensed under the SIL Open Font License, Version 1.1.
+https://scripts.sil.org/OFL
+
+### DejaVu Sans — `UI.ttf`
+Based on Bitstream Vera fonts.
+Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.
+DejaVu changes are in the public domain.
+Glyphs imported from Arev fonts are Copyright (c) 2006 by Tavmjong Bah.
+
+See the Bitstream Vera / DejaVu license text embedded in the font file.
+https://dejavu-fonts.github.io/
+
+## Runtime dependencies (not redistributed here by default)
+
+### SDL2 and SDL2_ttf
+Copyright (C) 1997-2024 Sam Lantinga et al.
+zlib license — https://www.libsdl.org/license.php
+
+Optional macOS developer convenience copies may live under `third_party/`
+as `.framework` bundles. Prefer system or package-manager installs for
+day-to-day builds (see the root README).

@@ -1,0 +1,15 @@
+/build/
+/dist/
+/exports/
+/userdata/
+*.dSYM/
+.DS_Store
+._*
+*.o
+*.dmg
+*.zip
+portmaster/jammr
+.idea/
+.vscode/
+*.swp
+*~
