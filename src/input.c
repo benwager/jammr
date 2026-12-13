@@ -30,6 +30,9 @@ static int g_typed_n = 0;
 static bool g_key_backspace = false;
 static bool g_key_return = false;
 static bool g_key_escape = false;
+/* Unmapped buttons already down when the pad opened. Ignored until release. */
+static uint32_t g_extra_ignore = 0;
+static bool g_extra_primed = false;
 
 void input_set_text_mode(bool on) {
     g_text_mode = on;
@@ -56,6 +59,8 @@ static void open_first_device(void) {
         g_joy = SDL_GameControllerGetJoystick(g_pad);
         g_joy_id = g_joy ? SDL_JoystickInstanceID(g_joy) : -1;
         g_joy_owned = false;
+        g_extra_ignore = 0;
+        g_extra_primed = false;
         return;
     }
     for (int i = 0; i < n; i++) {
@@ -78,6 +83,8 @@ void input_init(void) {
     g_joy_owned = false;
     g_trig_l2 = false;
     g_trig_r2 = false;
+    g_extra_ignore = 0;
+    g_extra_primed = false;
     g_wheel_y = 0;
     memset(g_prev_down, 0, sizeof(g_prev_down));
     memset(g_event_latched, 0, sizeof(g_event_latched));
@@ -137,6 +144,8 @@ void input_handle_event(const SDL_Event *e, SDL_Renderer *ren) {
             g_joy_id = -1;
             g_trig_l2 = false;
             g_trig_r2 = false;
+            g_extra_ignore = 0;
+            g_extra_primed = false;
             open_first_device();
         }
     } else if (e->type == SDL_JOYDEVICEREMOVED) {
@@ -145,6 +154,8 @@ void input_handle_event(const SDL_Event *e, SDL_Renderer *ren) {
             g_joy = NULL;
             g_joy_id = -1;
             g_joy_owned = false;
+            g_extra_ignore = 0;
+            g_extra_primed = false;
             open_first_device();
         }
     } else if (e->type == SDL_MOUSEWHEEL) {
@@ -198,6 +209,51 @@ void input_handle_event(const SDL_Event *e, SDL_Renderer *ren) {
 
 static inline bool sc_down(const Uint8 *ks, SDL_Scancode sc) {
     return ks && ks[sc] != 0;
+}
+
+/* True when this joystick button is already A/B/X/Y, a shoulder, Start,
+ * Select, the D-pad, or Guide in the SDL gamepad map. */
+static bool button_is_mapped(SDL_GameController *pad, int index) {
+    for (int b = 0; b < SDL_CONTROLLER_BUTTON_MAX; b++) {
+        SDL_GameControllerButtonBind bind =
+            SDL_GameControllerGetBindForButton(pad, (SDL_GameControllerButton)b);
+        if (bind.bindType == SDL_CONTROLLER_BINDTYPE_BUTTON && bind.value.button == index)
+            return true;
+    }
+    return false;
+}
+
+/* R36X-style FN is a real joystick button the map never names, so Guide
+ * stays dark. Any unmapped button is Menu. A contact that is already closed
+ * when the pad opens is ignored until it lets go, so a stuck line cannot
+ * hold Settings open. */
+static bool extra_button_held(SDL_GameController *pad) {
+    SDL_Joystick *joy = SDL_GameControllerGetJoystick(pad);
+    if (!joy) return false;
+    int n = SDL_JoystickNumButtons(joy);
+    if (n > 32) n = 32;
+    if (!g_extra_primed) {
+        g_extra_ignore = 0;
+        for (int i = 0; i < n; i++) {
+            if (button_is_mapped(pad, i)) continue;
+            if (SDL_JoystickGetButton(joy, i)) g_extra_ignore |= (1u << i);
+        }
+        g_extra_primed = true;
+    }
+    bool held = false;
+    uint32_t still = 0;
+    for (int i = 0; i < n; i++) {
+        if (button_is_mapped(pad, i)) continue;
+        uint32_t bit = 1u << i;
+        bool down = SDL_JoystickGetButton(joy, i) != 0;
+        if (down && (g_extra_ignore & bit)) {
+            still |= bit;
+            continue;
+        }
+        if (down) held = true;
+    }
+    g_extra_ignore = still;
+    return held;
 }
 
 /* Digital triggers are 0 or 32767, so this is still instant. A resting
@@ -277,8 +333,10 @@ void input_update(InputState *in, SDL_Renderer *ren) {
         now[BTN_R1] |= SDL_GameControllerGetButton(g_pad, SDL_CONTROLLER_BUTTON_RIGHTSHOULDER) != 0;
         now[BTN_SELECT] |= SDL_GameControllerGetButton(g_pad, SDL_CONTROLLER_BUTTON_BACK) != 0;
         now[BTN_START]  |= SDL_GameControllerGetButton(g_pad, SDL_CONTROLLER_BUTTON_START) != 0;
-        /* Replace (don't OR) so a latched keyboard M from gptokeyb can't double-fire */
-        now[BTN_MENU] = SDL_GameControllerGetButton(g_pad, SDL_CONTROLLER_BUTTON_GUIDE) != 0;
+        /* Replace (don't OR) so a latched keyboard M from gptokeyb can't double-fire.
+         * Guide is Menu on pads that have one. An unmapped extra button (FN) is too. */
+        now[BTN_MENU] = SDL_GameControllerGetButton(g_pad, SDL_CONTROLLER_BUTTON_GUIDE) != 0
+                     || extra_button_held(g_pad);
 
         /* Press high, release low. A trigger that rests above a single
          * threshold (common on these handhelds) otherwise holds Build forever. */
